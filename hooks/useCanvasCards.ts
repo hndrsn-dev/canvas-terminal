@@ -192,7 +192,7 @@ export function useCanvasCards(
         const next = { ...cardsRef.current };
         delete next[nodeId];
         commitCards(next);
-        clearCanvas();
+        redrawAllConnectors();
         return;
       }
 
@@ -208,12 +208,12 @@ export function useCanvasCards(
           const next = { ...cardsRef.current };
           delete next[nodeId];
           commitCards(next);
-          clearCanvas();
+          redrawAllConnectors();
           cancelAnimationRef.current = null;
         },
       });
     },
-    [canvasRef, clearCanvas, commitCards, drawSiblings],
+    [canvasRef, commitCards, drawSiblings, redrawAllConnectors],
   );
 
   const toggleCard = useCallback(
@@ -235,9 +235,9 @@ export function useCanvasCards(
   const hideCard = useCallback(
     (nodeId: NodeId) => {
       updateCard(nodeId, { hidden: true, connector: null });
-      clearCanvas();
+      redrawAllConnectors();
     },
-    [clearCanvas, updateCard],
+    [redrawAllConnectors, updateCard],
   );
 
   const restoreCard = useCallback(
