@@ -1,0 +1,88 @@
+import type { PanelData } from "@/types/spatial";
+
+export const TRAVEL_MODE_PANEL_DATA: PanelData = {
+  tag: "01 — Professional · Shipped",
+  title: "United Airlines Travel Mode",
+  stats: [
+    { num: "96%", label: "Preference rate" },
+    { num: "80", label: "NPS score" },
+    { num: "4.97", label: "Confidence rating" },
+  ],
+  lede: "Travel day is the highest-stakes moment in a traveler's relationship with an airline. People are anxious, time-pressured, and reaching for third-party apps because the airline app isn't good enough. We bet that redesigning the information architecture — not just the UI — could change that.",
+  sections: [
+    {
+      id: "nav",
+      heading: "The Navigation Decision",
+      body: "Users found 2 navigation categories too limiting and 7+ overwhelming. We landed on a 3-category system — segmented by flight legs and connection — that 73% of users preferred. The horizontal pill nav provides clear delineation without cognitive overload.",
+      inlineImage: {
+        label: "Navigation system — 3-category pill nav",
+        caption: "ORD–EWR · Connection · EWR–MUC",
+        palette: "olive",
+      },
+      aTag: "Artifact — Exploration",
+      aTitle: "Navigation Iterations",
+      aLabel: "8 navigation explorations — from 2 to 7 categories",
+      aSub: "The full iteration set before landing on 3",
+      palette: "olive",
+      aW: 300,
+      aH: 260,
+    },
+    {
+      id: "flight-block",
+      heading: "The Flight Block",
+      body: "As the lead designer for the flight block, I focused on progressive disclosure: essential information first, deeper details one tap away. Status communication through color-coded badges. Contextual content that adapts based on travel phase. Boarding time moved closer to gate information based on user feedback, secondary content clutter reduced by 40%.",
+      splitImage: {
+        label: "Flight block — on-time state",
+        caption: "One of 4 component states",
+        palette: "amber",
+      },
+      stats: [
+        { num: "40%", label: "Clutter reduced" },
+        { num: "4", label: "Component states" },
+        { num: "44pt", label: "Min touch target" },
+      ],
+      aTag: "Artifact — Component",
+      aTitle: "Flight Block States",
+      aLabel: "Flight block — all 4 states annotated",
+      aSub: "Pre-boarding → boarding → in-flight → arrived",
+      palette: "amber",
+      aW: 420,
+      aH: 380,
+    },
+    {
+      id: "arrival",
+      heading: "The Arrival Problem",
+      body: "8 of 12 users were confused when pre-boarding and arrival information appeared together. 12 of 20 wanted baggage claim more prominent. We created clear separation between gate-level and arrival-level content, elevated baggage claim in the hierarchy, and added map previews for wayfinding.",
+      quote: {
+        text: "Everything is at my fingertips that I need, plus more that I may or may not need — which is, I think, the key here.",
+        attr: "Participant, moderated session",
+      },
+      aTag: "Artifact — Before / After",
+      aTitle: "Arrival Card",
+      aLabel: "Arrival card — before and after hierarchy",
+      aSub: "Gate-level vs. arrival-level content separation",
+      palette: "olive",
+      aW: 360,
+      aH: 320,
+    },
+    {
+      id: "connection",
+      heading: "Connection Saver",
+      body: "18 of 20 users said the map and timing gave them strong reassurance. The interactive connection screen shows current location, next gate, walking time estimates, and amenities along the route. The feature users most frequently described as a \"game-changer.\"",
+      inlineImage: {
+        label: "Connection screen — map + wayfinding",
+        caption: "Interactive walking route with timing and amenities",
+        palette: "amber",
+      },
+      aTag: "Artifact — Screen",
+      aTitle: "Connection Saver",
+      aLabel: "Connection screen — full interactive prototype",
+      aSub: "Real-time walk time · amenities · gate map",
+      palette: "amber",
+      aW: 480,
+      aH: 420,
+    },
+  ],
+  closing:
+    "This project reinforced something I keep coming back to: when stress is high, comprehensive information builds confidence — but only when it's organized with clear hierarchy. The question isn't how little can we show. It's what serves this person right now.",
+};
